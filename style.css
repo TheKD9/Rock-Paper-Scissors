@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #ffffff;
+    height: 5rem;
+    line-height: 5rem;
+    text-align: center;
+}
+.choice{
+    height: 165px;
+    width: 165px;
+}
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+.choice:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.score-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 2rem;
+    gap: 2rem;
+}
+#player-score, #computer-score {
+    font-size: 4rem;
+    margin: 0 1rem;
+}
+
+.msg-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.msg {
+    background-color: #081b31;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    font-size: 2rem;
+    color: #ffffff;
+    display: inline;
+    
+}
+
+.result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+    gap: 2rem;
+}
+.selected {
+    background-color: #081b31;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    font-size: 2rem;
+    color: #ffffff;
+    display: inline;
+}
+.reset{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+    gap: 2rem;
+}
+.restart{
+    background-color: #081b31;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    font-size: 2rem;
+    color: #ffffff;
+    
+}
+#resetgame:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: background-color 0.3s ease;
+}
